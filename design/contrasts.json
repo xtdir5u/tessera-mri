@@ -1,0 +1,90 @@
+{
+  "training_base": "observed-course.yaml",
+  "ablation_s2": {
+    "elapsed": [
+      "model.removal=elapsed"
+    ],
+    "gate": [
+      "model.removal=gate"
+    ],
+    "context": [
+      "model.removal=context"
+    ],
+    "selectivity": [
+      "model.removal=selectivity"
+    ],
+    "description": [
+      "model.removal=description"
+    ]
+  },
+  "table_2": {
+    "complete_case": [
+      "family=complete_case"
+    ],
+    "modality_dropout": [
+      "family=modality_dropout"
+    ],
+    "decayed_recurrent": [
+      "family=decayed_recurrent"
+    ],
+    "latent_differential_equation": [
+      "family=latent_differential_equation"
+    ],
+    "mask_token_transformer": [
+      "family=mask_token_transformer"
+    ],
+    "no_context": [
+      "model.removal=context"
+    ],
+    "imputers": {
+      "weights": "complete_case",
+      "methods": [
+        "mice",
+        "missforest",
+        "gain"
+      ],
+      "space": "shared_encoder_features"
+    }
+  },
+  "supplement_9": {
+    "rank_fits": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "encoder_stage_widths": {
+      "nominal_1.2_million": [
+        24,
+        48,
+        100
+      ],
+      "nominal_4.8_million": [
+        48,
+        96,
+        200
+      ],
+      "nominal_11.6_million": [
+        72,
+        136,
+        320
+      ]
+    },
+    "retrieval_keys_fixed_weights": [
+      "site",
+      "site_vendor",
+      "site_vendor_protocol"
+    ]
+  },
+  "table_5_fixed_weights": {
+    "context_cases": [
+      0,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ]
+  }
+}

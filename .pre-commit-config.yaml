@@ -1,0 +1,13 @@
+repos:
+  - repo: local
+    hooks:
+      - id: lint
+        name: Check research modules
+        entry: ruff check
+        language: system
+        types: [python]
+      - id: style
+        name: Check source formatting
+        entry: black --check
+        language: system
+        types: [python]

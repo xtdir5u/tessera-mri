@@ -1,0 +1,268 @@
+{
+  "source": "Selective state space model with retrieval adaptation for breast response phenotyping under missing sequences",
+  "pattern_order": [
+    7,
+    3,
+    5,
+    1,
+    6,
+    2,
+    4
+  ],
+  "table_1": {
+    "patients": 4126,
+    "development": 3300,
+    "test": 826,
+    "complete_test": 525,
+    "incomplete_test": 301,
+    "examinations": 11238,
+    "patterns": [
+      7142,
+      1684,
+      1502,
+      622,
+      187,
+      76,
+      25
+    ],
+    "absent": [
+      288,
+      2149,
+      2382
+    ]
+  },
+  "table_3": {
+    "three_visits": 464,
+    "two_visits": [
+      271,
+      60,
+      31
+    ],
+    "span_months": [
+      1.6,
+      3.1,
+      5.2
+    ],
+    "mae_mm": [
+      13.4,
+      9.9,
+      7.1
+    ]
+  },
+  "table_4": {
+    "eligible": 601,
+    "band_sizes": [
+      214,
+      218,
+      169
+    ],
+    "band_pcr": [
+      86,
+      38,
+      8
+    ]
+  },
+  "table_5": {
+    "k": [
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "excess": [
+      0.0232,
+      0.0161,
+      0.0119,
+      0.008,
+      0.0059,
+      0.0039
+    ],
+    "panel_a_k32": 0.882,
+    "panel_b_k32": 0.883,
+    "external_patients": 846,
+    "external_examinations": 1692
+  },
+  "table_6": {
+    "eligible": [
+      1286,
+      667
+    ],
+    "scored": [
+      1241,
+      648
+    ],
+    "flags": [
+      279,
+      152
+    ]
+  },
+  "supplement_8": {
+    "scored_by_site": [
+      [
+        88,
+        74,
+        52
+      ],
+      [
+        82,
+        70,
+        49
+      ],
+      [
+        91,
+        76,
+        53
+      ],
+      [
+        79,
+        68,
+        47
+      ],
+      [
+        86,
+        72,
+        50
+      ],
+      [
+        86,
+        71,
+        47
+      ],
+      [
+        82,
+        76,
+        68
+      ],
+      [
+        78,
+        74,
+        66
+      ],
+      [
+        72,
+        70,
+        62
+      ]
+    ],
+    "flags": [
+      49,
+      45,
+      53,
+      42,
+      49,
+      41,
+      54,
+      52,
+      46
+    ]
+  },
+  "supplement_14": {
+    "counts": [
+      [
+        2149,
+        410,
+        323,
+        126,
+        35,
+        14,
+        5
+      ],
+      [
+        1768,
+        388,
+        339,
+        127,
+        35,
+        16,
+        5
+      ],
+      [
+        1253,
+        305,
+        298,
+        107,
+        33,
+        14,
+        4
+      ],
+      [
+        984,
+        295,
+        279,
+        126,
+        38,
+        15,
+        5
+      ],
+      [
+        648,
+        177,
+        160,
+        75,
+        24,
+        9,
+        3
+      ],
+      [
+        340,
+        109,
+        103,
+        61,
+        22,
+        8,
+        3
+      ]
+    ],
+    "site_totals": [
+      3062,
+      2678,
+      2014,
+      1742,
+      1096,
+      646
+    ]
+  },
+  "supplement_15": {
+    "rho": [
+      0.041,
+      0.058,
+      0.072,
+      0.089,
+      0.104,
+      0.118
+    ],
+    "adapted": [
+      0.014,
+      0.014,
+      0.015,
+      0.015,
+      0.016,
+      0.016
+    ],
+    "pooled": [
+      0.055,
+      0.058,
+      0.061,
+      0.065,
+      0.068,
+      0.07
+    ],
+    "slopes": [
+      0.03,
+      0.2
+    ]
+  },
+  "appendix": {
+    "span_amplitude_mm": 17.5,
+    "rate": 0.175,
+    "probability_amplitude": 0.0145,
+    "months": 5.2,
+    "context_term": 0.008,
+    "regime_scale": 0.3,
+    "tolerated": 0.023,
+    "reported_threshold": 0.031,
+    "reported_span_term": 0.0057
+  }
+}

@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "selective-state-space-model-with-retrieval-adaptation-for-breast-response-phenotyping-under-missing-sequences"
+version = "0.1.0"
+description = "Selective state space model with retrieval adaptation for breast response phenotyping under missing sequences"
+readme = "README.md"
+requires-python = ">=3.11"
+dynamic = ["dependencies"]
+
+[project.scripts]
+tessera-duke = "tessera.duke:main"
+tessera-study = "tessera.study:main"
+tessera-panels = "tessera.offline:main"
+tessera-filling = "tessera.imputed_panel:main"
+tessera-accrual = "tessera.accrual:main"
+tessera-sensitivity = "tessera.sensitivity:main"
+tessera-visit-panel = "tessera.visit_panel:main"
+tessera-table-audit = "tessera.table_audit:main"
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+where = ["code"]
+include = ["tessera*"]
+namespaces = false
+
+[tool.mypy]
+strict = true
+mypy_path = "code"
+
+[[tool.mypy.overrides]]
+module = ["scipy.*", "sklearn.*", "openpyxl.*"]
+ignore_missing_imports = true
+
+[tool.black]
+target-version = ["py311"]
+line-length = 100
+
+[tool.isort]
+profile = "black"
+line_length = 100
+
+[tool.ruff]
+line-length = 100

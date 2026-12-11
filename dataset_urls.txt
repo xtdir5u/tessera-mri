@@ -1,0 +1,5 @@
+https://www.cancerimagingarchive.net/collection/duke-breast-cancer-mri/
+https://portal.imaging.datacommons.cancer.gov/collections/duke_breast_cancer_mri/
+https://idc-open-metadata.s3.us-east-1.amazonaws.com/bigquery_export/idc_v25_clinical/duke_breast_cancer_mri_clinical/000000000000.parquet
+https://idc-open-metadata.s3.us-east-1.amazonaws.com/bigquery_export/idc_v25_clinical/column_metadata/000000000000.parquet
+https://idc-open-metadata.s3.us-east-1.amazonaws.com/bigquery_export/idc_v25_clinical/bamf_aimi_annotations_breast_mr_qa_results/000000000000.parquet
